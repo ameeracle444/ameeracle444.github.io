@@ -9,13 +9,18 @@
   </head>
 
 <body>
-<div class="container-fluid">
-  <nav class="navbar sticky-top navbar-expand-lg bg-body-tertiary-subtle fw-bold" data-bs-theme="light">
-      <ul class="navbar-nav">
+<header>
+  <div class="container-fluid">
+    <h1 class="text-center">Ameera's Wonderful Curriculum Vitae</h1>
+</div>
+</header>
+<nav class="navbar sticky-top navbar-expand fw-bold">
+  <div class="container-fluid">
+    <ul class="navbar-nav mx-auto">
         <li class="nav-item">
           <a class="nav-link" aria-current="page" href="#Home">Home</a>
         </li>
-        <li class="nav-item">
+         <li class="nav-item">
           <a class="nav-link" href="#Education">Education</a>
         </li>
         <li class="nav-item">
@@ -31,8 +36,9 @@
           <a class="nav-link" href="#Contact">Contact</a>
         </li>
       </ul>
-  </nav>
 </div>
+</nav>
+
 <div class="container-fluid">
   <section id="Home">
     <h3> Home </h3>
@@ -48,33 +54,86 @@
     <section id="Professional">
        <h3>Professional Experience</h3>
          <h5>Dollard des Ormeaux Public Library</h5>
-            <p> Provided specific information and access 
-              to materials to users following a major flood
-              that restricted library access; assisted head
-              librarians with assessing missing materials 
-              and developing future projects </p>
-          <h5>Kirkland Public Library</h5>
-             <p>
-              Assisted patrons in accessing library services, arranged and organized documents according to the cataloguing system, and carried out minor repairs to damaged materials 
-             </p>
-            <h5>West Island Citizen Advocacy</h5>
-               <p>
-                  Provided practical support to isolated individuals in terms  of crisis intervention, documentation assistance and social support in collaboration with various local organizations
-                </p>
-            <h5>Cognition, Aging and Psychophysiology Lab</h5>
-                <p>Carried out in-depth research, produced a literature review,and completed data analysis for an original thesis under the supervision of Dr. Natalie A Phillips, lead researcher
-                </p>
-             <h5>Montreal Fluency Centre: Taylor Adolescent Program</h5>
-                <p> Evidence-based after-school tutoring program for students in grades 5-11 with learning and language difficulties, ADHD and/or on the autism spectrum
-                </p>
+          <h6>Library Technician | August 2026 – Present</h6>
+            <ul>
+              <li>Assist patrons with reference and research inquiries, both over the phone and in-person </li>
+              <li>Assess damaged materials, and determined whether they were to be replaced, repaired or weeded based on popularity, availability and relevance to the overall collection </li>
+              <li>Work on various weeding and re-cataloguing projects </li>
+            </ul>
+         <h5>City of Pointe Claire </h5>
+          <h6>Receptionist and Attendant | September 2021 – November 2026</h6>
+            <ul>
+              <li>Responded to inquiries regarding activities, public services, and upcoming events </li>
+              <li>Performed various clerical duties such as data entry, managing register balance, and keeping log of borrowed materials </li>
+              <li>Worked at Stewart Hall, the Pointe-Claire Canoe Club, and the Bob Birnie Arena </li>
+            </ul>
+         <h5>Kirkland Public Library</h5>
+          <h6>Library Clerk | September 2024 – September 2026</h6>
+            <ul>
+              <li>Ensured that library materials were returned, weeded, catalogued correctly, shelved, and sent for repairs when needed </li>
+              <li>Provided a professional and friendly service to patrons by either responding to questions or redirecting them to the librarian on duty </li>
+            </ul>
+         <h5>West Island Citizen Advocacy</h5>
+          <h6>Community Worker | February 2024 – October 2025 </h6>
+            <ul>
+              <li>Provided practical support to isolated individuals by way of crisis intervention, documentation assistance, and social support </li>
+              <li>Participated in various round tables with local non-profit organizations, information sessions, and promotional events to raise awareness and increase participation in the organization </li>
+              <li>Hosted various social events to encourage community building, and help break isolation by bringing volunteers and clients together </li>
+            </ul>
    </section>
+    <section id="Academic">
+      <h3> Academic and Volunteer Experience</h3>
+         <h5>Family Resource Centre and Library</h5>
+          <h6>Volunteer Student Librarian | November 2026 – Present</h6>
+            <ul>
+              <li>Assist  library technician and librarian with distributing books to patrons, and ensuring the library maintains a cheerful atmosphere during visits </li>
+              <li>Will participate in creating a small library for the in-patient psychiatric unit of the Montreal Children’s Hospital; project will consist of curating a selection of books, and having weekly discussions (in-progress) </li>
+              <li>Familiarize myself with the NLM classification scheme as well as the centre’s unique cataloguing system for their online and in-person  collection of books and resources </li>
+            </ul>
+         <h5>Dollard-des-Ormeaux Public Library</h5>
+          <h6> Student Reference Intern | May 2026 – August 2026</h6>
+            <ul>
+              <li>Assisted patrons with reference and research inquiries, both over phone and in person </li>
+              <li>Managed a weekly display of new series, compiled borrowing statistics, and replenished the display when selection dwindled </li>
+              <li>Aided librarians and other staff in re-establishing library services following a major flood which left the library inaccessible to the public </li>
+            </ul>
+         <h5>Cognition, Aging and Psychophysiology Lab</h5>
+          <h6>Thesis Student, under the supervision of Dr. Natalie A. Phillips | June 2023 – April 2024</h6>
+            <ul>
+              <li>Wrote a literature review to identify gaps in research on brain functional connectivity in older adults with Alzheimer’s disease </li>
+              <li>Performed seed-based analyses using the CONN Toolbox in MATLAB to explore connectivity pathways between the left and right hippocampi and the olfactory network using data obtained from the COMPASS-ND database </li>
+              <li>Presented the results of my thesis to my thesis class, titled: <i>Olfactory Performance as a Predictor of Hippocampal Functional Connectivity in Individuals at Risk of Dementia</i> </li>
+            </ul>
+          </p>
+         <h5>Montreal Fluency Centre</h5>
+          <h6>Tutor Mentor for the Taylor Adolescent Program | August 2022 – June  2023 </h6>
+            <ul>
+              <li>Following evidence-based practices, provided one-to-one after-school peer mentoring, academic strategy coaching, reading, writing, math, and self-advocacy support </li>
+              <li>Worked with students with learning or language difficulties, communication disorders or/and who were on the autism spectrum </li>
+              <li>Participated in weekly meetings to discuss students’ progress with other tutors and clinical professionals including a school psychologist, and a speech and language pathologist </li>
+            </ul>
+     </section>
      <section id="Skills">
         <h3> Skills</h3>
-            <p> This is my body </p>    
+            <h5>Technical</h5>
+              <ul>
+                <li> Office Suite (Word, Excel, PowerPoint, Outlook) </li>
+                <li> Google Suite (Docs, Sheets, Slides, Forms) </li>
+                <li> Zotero Reference Manager </li>
+                <li> MATLAB and CONN Toolbox for fMRI analysis </li>
+                <li> R Studio </li>
+                <li> V-Smart for document management </li>
+              </ul>
+            <h5>Languages</h5>
+              <ul>
+                <li> English: Native proficiency </li>
+                <li> French: Professional proficiency </li>
+                <li> Bangla: Basic proficiency </li>
+              </ul>
       </section>
     <section id="Contact">
     <h3> Contact</h3>
-      <div class="mx-left" style="width: 400px;">
+      <div class="mb-3 w-100" style="max-width: 400px;">
         <label for="exampleFormControlInput1" class="form-label">Email</label>
         <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
       </div>
