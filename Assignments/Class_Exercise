@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore My Favourite City</title>
+</head>
+<body>
+    <h1>Welcome to My Favourite City</h1>
+    <p>This page introduces my favourite city and some places to visit.</p>
+    <h2>About the City</h2>
+    <p>The city has museums, parks, and interesting neighbourhoods.</p>
+    <p>It is a <strong>great place to explore</strong></p>
+</body>
