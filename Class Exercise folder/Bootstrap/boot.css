@@ -17,15 +17,14 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
    Brand values live here; each variable explains which site elements it affects.
    RGB channels are comma-separated and must match the corresponding hex colour.
    ======================================================================== */
-   :root{
+:root{
   /* Brand palette */
-  --site-primary: rgba(165, 29, 8, 0.812); /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
-  --site-primary-hover: rgba(165, 29, 8, 0.812); /* EDIT: primary hover colour; hovered buttons and links */
-  --site-primary-active: rgba(165, 29, 8, 0.812); /* EDIT: pressed/selected primary button colour */
+  --site-primary: #000000; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
+  --site-primary-hover: #790707; /* EDIT: primary hover colour; hovered buttons and links */
+  --site-primary-active: #790707; /* EDIT: pressed/selected primary button colour */
   --site-primary-rgb: 100, 193, 66; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
-  --site-secondary: #64748b; /* EDIT: secondary brand colour; secondary buttons and utility classes */
-  --site-tertiary: #7c1414; /* EDIT: tertiary brand colour; tertiary buttons and utility classes */
-  --site-secondary-hover: #475569; /* EDIT: hover state for secondary buttons and links */
+  --site-secondary: #086fff; /* EDIT: secondary brand colour; secondary buttons and utility classes */
+  --site-secondary-hover: #790707; /* EDIT: hover state for secondary buttons and links */
   --site-secondary-active: #334155; /* EDIT: pressed/selected secondary buttons */
   --site-secondary-rgb: 100, 116, 139; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
 
@@ -40,19 +39,19 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
   --site-danger-rgb: 220, 53, 69; /* EDIT: RGB channels matching danger colour */
 
   /* Backgrounds and text */
-  --site-body-bg: #0f0101; /* EDIT: overall page background */
-  --site-surface: #d2ddfe; /* EDIT: cards, forms, modals and accordion backgrounds */
-  --site-surface-muted: #000c17; /* EDIT: shaded sections, card headers, dropdown hover and footer */
-  --site-text: #212529; /* EDIT: default paragraph/body and table text */
-  --site-text-muted: #00275e; /* EDIT: subdued labels, footer text and .text-muted */
-  --site-heading: #7f0000; /* EDIT: all heading text (h1â€“h6), navbar brand */
-  --site-border: #000000; /* EDIT: cards, forms, tables and component borders */
-  --site-link: #000000;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
-  --site-link-hover: rgba(165, 29, 8, 0.812);; /* EDIT: hyperlinks on mouse hover */
+  --site-body-bg: #dbb6b6; /* EDIT: overall page background */
+  --site-surface: #ffffff; /* EDIT: cards, forms, modals and accordion backgrounds */
+  --site-surface-muted: #790707; /* EDIT: shaded sections, card headers, dropdown hover and footer */
+  --site-text: #000000; /* EDIT: default paragraph/body and table text */
+  --site-text-muted: #64748b; /* EDIT: subdued labels, footer text and .text-muted */
+  --site-heading: #790707; /* EDIT: all heading text (h1â€“h6), navbar brand */
+  --site-border: #dee2e6; /* EDIT: cards, forms, tables and component borders */
+  --site-link: #e91c4c;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
+  --site-link-hover: #451ccc;; /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
-  --site-font: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
-  --site-heading-font: var(--site-font); /* EDIT: font for headings h1â€“h6 */
+  --site-font: Andale Mono; /* EDIT: body text font stack, form and Bootstrap body font */
+  --site-heading-font: var(Helvetica); /* EDIT: font for headings h1â€“h6 */
   --site-base-size: 1rem; /* EDIT: body text size; rem-based sizes depend on root font size */
   --site-line-height: 1.6; /* EDIT: body paragraph line spacing */
   --site-h1-size: clamp(2rem, 4vw, 3rem); /* EDIT: H1 heading size, responsive via clamp() */
@@ -149,8 +148,7 @@ button:focus-visible,
 .text-primary-emphasis { color: var(--site-primary-hover) !important; }
 .bg-primary { background-color: rgba(var(--site-primary-rgb), var(--bs-bg-opacity, 1)) !important; }
 .bg-secondary { background-color: rgba(var(--site-secondary-rgb), var(--bs-bg-opacity, 1)) !important; }
-.bg-tertiary { background-color: black, var(--bs-bg-opacity, 1)) !important; }
-.bg-primary-subtle { background-color: rgb(90, 44, 44), 0.12) !important; }
+.bg-primary-subtle { background-color: rgba(var(--site-primary-rgb), 0.12) !important; }
 .bg-secondary-subtle { background-color: rgba(var(--site-secondary-rgb), 0.12) !important; }
 .border-primary { border-color: rgba(var(--site-primary-rgb), var(--bs-border-opacity, 1)) !important; }
 .border-secondary { border-color: rgba(var(--site-secondary-rgb), var(--bs-border-opacity, 1)) !important; }
@@ -171,10 +169,10 @@ button:focus-visible,
 }
 /* Filled primary button: text, background, border, hover, active and disabled states; brand colours use Section A. EDIT HERE: #fff label contrast. */
 .btn-primary {
-  --bs-btn-color: #fdfcfc;
+  --bs-btn-color: (#790707);
   --bs-btn-bg: var(--site-primary);
   --bs-btn-border-color: var(--site-primary);
-  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-color: #790707;
   --bs-btn-hover-bg: var(--site-primary-hover);
   --bs-btn-hover-border-color: var(--site-primary-hover);
   --bs-btn-focus-shadow-rgb: var(--site-primary-rgb);
@@ -189,7 +187,7 @@ button:focus-visible,
 .btn-outline-primary {
   --bs-btn-color: var(--site-primary);
   --bs-btn-border-color: var(--site-primary);
-  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-color: #790707;
   --bs-btn-hover-bg: var(--site-primary-hover);
   --bs-btn-hover-border-color: var(--site-primary-hover);
   --bs-btn-focus-shadow-rgb: var(--site-primary-rgb);
@@ -217,7 +215,7 @@ button:focus-visible,
 }
 /* Outlined secondary button: outlined, hover, selected and disabled; uses Section A. EDIT HERE: #fff label contrast. */
 .btn-outline-secondary {
-  --bs-btn-color: var(--site-secondary);
+ --bs-btn-color: var(--site-secondary);
   --bs-btn-border-color: var(--site-secondary);
   --bs-btn-hover-color: #fff;
   --bs-btn-hover-bg: var(--site-secondary-hover);
@@ -263,22 +261,20 @@ button:focus-visible,
 /* ========================================================================
    F. NAVIGATION, NAVBARS, AND DROPDOWNS
    ======================================================================== */
-.navbar { 
-  --bs-navbar-brand-color: var(rgb(146, 52, 68)); 
-}
-.navbar-brand { font-weight: 800; }
+.navbar { --bs-navbar-brand-color: var(--site-heading); }
+.navbar-brand { font-weight: 700; }
 /* Light navbar links: normal, hover and active colours from Section A. */
 .navbar-light, .navbar[data-bs-theme="light"] {
-  --bs-navbar-color: var(rgb(0, 0, 255));
+  --bs-navbar-color: var(--site-text);
   --bs-navbar-hover-color: var(--site-primary);
   --bs-navbar-active-color: var(--site-primary);
 }
 .nav-link:hover, .nav-link:focus { color: var(--site-link-hover); }
-.nav-pills { --bs-nav-pills-border-radius: var(rgb(149, 20, 166)); }
+.nav-pills { --bs-nav-pills-border-radius: var(--site-radius); }
 /* Active pill navigation: primary background. */
 .nav-pills .nav-link.active,
-.nav-pills .show > .nav-link { background-color: var(rgb(91, 200, 120)); }
-.nav-tabs .nav-link.active { color: var(rgb(53, 153, 150)); }
+.nav-pills .show > .nav-link { background-color: var(--site-primary); }
+.nav-tabs .nav-link.active { color: var(--site-primary); }
 /* Dropdown menus: border, radius, hover background/text and selected item. EDIT HERE: #fff active item text contrast. */
 .dropdown-menu {
   --bs-dropdown-border-radius: var(--site-radius);
