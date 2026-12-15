@@ -107,18 +107,18 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
    ======================================================================== */
 /* Body: applies site font, size, line spacing, text and page background; edit --site-* settings in Section A. COPILOT ASSISTED WITH BACKGROUND IMAGE opacity*/
 body {
-  margin-left: 40px;
-  margin-right: 40px;
+  margin: 0;
+  padding: 1rem;
   font-family: var(--site-font);
-  font-size: var(--site-base-size);
-  line-height: var(--site-line-height);
+  font-size: 1rem;
+  line-height: 1.6;
   color: var(--site-text);
   background: var(--site-body-bg);
-
-  background-image: 
-  linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)), url('../Assets/toile.webp');
-  background-size: 100%;
-  background-position: center;  
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)),
+    url('../Assets/toile.webp');
+  background-size: cover;
+  background-position: center;
 }
 /* Headings: typography and colour for HTML headings and Bootstrap .h1â€“.h6; edit Section A (line-height is 1.2 here). */
 h1, h2, h3, h4, h5, h6,
