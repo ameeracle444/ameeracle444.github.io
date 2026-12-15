@@ -14,7 +14,7 @@
     <h1 class="text-center">Ameera's Wonderful Curriculum Vitae</h1>
 </div>
 </header>
-<nav class="navbar sticky-top navbar-expand fw-bold">
+<nav class="navbar sticky-top navbar-expand-lg fw-bold">
   <div class="container-fluid">
     <ul class="navbar-nav mx-auto">
         <li class="nav-item">
@@ -43,6 +43,19 @@
   <section id="Home">
     <h3> Home </h3>
       <p> Welcome, this is my wonderful curriculum vitae! </p>
+      <div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Interested in a PDF version of my CV? How about also in French? I've got you covered!
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <iframe src="../Assets/KabirCV_AP_2026.pdf" width="100%" height="600px"></iframe>
+      </div>
+    </div>
+  </div>
   </section>
     <section id="Education">
       <h3> Education </h3>
@@ -134,20 +147,20 @@
     <section id="Contact">
     <h3> Contact</h3>
       <div class="mb-3 w-100" style="max-width: 400px;">
-        <label for="exampleFormControlInput1" class="form-label">Email</label>
-        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+        <label for="email" class="form-label">Email</label>
+        <input type="email" class="form-control" id="email" placeholder="name@example.com">
       </div>
       <div class="mx-left" style="width: 400px;">
-        <label for="exampleFormControlInput1" class="form-label">Last Name</label>
-        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="Doe">
+        <label for="lastName" class="form-label">Last Name</label>
+        <input type="text" class="form-control" id="lastName" placeholder="Doe">
       </div>  
       <div class="mx-left" style="width: 400px;">
-        <label for="exampleFormControlInput1" class="form-label">First Name</label>
-        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="Jane">
+        <label for="firstName" class="form-label">First Name</label>
+        <input type="text" class="form-control" id="firstName" placeholder="Jane">
       </div>
       <div class="mx-left" style="width: 400px;">
-        <label for="exampleFormControlTextarea1" class="form-label">Message</label>
-        <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+        <label for="message" class="form-label">Message</label>
+        <textarea class="form-control" id="message" rows="3"></textarea>
       </div>
       <div class ="btn-group p-2">
         <button type="button" class="btn btn-primary gap-9">Submit</button>
