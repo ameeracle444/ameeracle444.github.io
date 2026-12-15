@@ -19,8 +19,8 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
    ======================================================================== */
 :root{
   /* Brand palette */
-  --site-primary: #000000; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
-  --site-primary-hover: #790707; /* EDIT: primary hover colour; hovered buttons and links */
+  --site-primary: #a5a0a0; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
+  --site-primary-hover: #a55454; /* EDIT: primary hover colour; hovered buttons and links */
   --site-primary-active: #790707; /* EDIT: pressed/selected primary button colour */
   --site-primary-rgb: 100, 193, 66; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
   --site-secondary: #086fff; /* EDIT: secondary brand colour; secondary buttons and utility classes */
@@ -41,17 +41,17 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
   /* Backgrounds and text */
   --site-body-bg: #dbb6b6; /* EDIT: overall page background */
   --site-surface: #ffffff; /* EDIT: cards, forms, modals and accordion backgrounds */
-  --site-surface-muted: #790707; /* EDIT: shaded sections, card headers, dropdown hover and footer */
+  --site-surface-muted: #e6cccc; /* EDIT: shaded sections, card headers, dropdown hover and footer */
   --site-text: #000000; /* EDIT: default paragraph/body and table text */
   --site-text-muted: #64748b; /* EDIT: subdued labels, footer text and .text-muted */
-  --site-heading: #790707; /* EDIT: all heading text (h1â€“h6), navbar brand */
+  --site-heading: #a04646; /* EDIT: all heading text (h1â€“h6), navbar brand */
   --site-border: #dee2e6; /* EDIT: cards, forms, tables and component borders */
-  --site-link: #e91c4c;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
+  --site-link: #aa828b;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
   --site-link-hover: #451ccc;; /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
-  --site-font: Andale Mono; /* EDIT: body text font stack, form and Bootstrap body font */
-  --site-heading-font: var(Helvetica); /* EDIT: font for headings h1â€“h6 */
+  --site-font: Helvetica; /* EDIT: body text font stack, form and Bootstrap body font */
+  --site-heading-font: Andale Mono, Helvetica, sans-serif;; /* EDIT: font for headings h1â€“h6 */
   --site-base-size: 1rem; /* EDIT: body text size; rem-based sizes depend on root font size */
   --site-line-height: 1.6; /* EDIT: body paragraph line spacing */
   --site-h1-size: clamp(2rem, 4vw, 3rem); /* EDIT: H1 heading size, responsive via clamp() */
@@ -113,7 +113,7 @@ body {
   color: var(--site-text);
   background: var(--site-body-bg);
   background-image: url('../../Assets/toile.webp');
-  box-shadow: inset 0 0 0 2000px rgba(242, 237, 240, 0.657);
+  box-shadow: inset 0 0 0 2000px rgba(255, 252, 254, 0.657);
   background-size: cover;
   background-position: center;  
 }
@@ -169,10 +169,10 @@ button:focus-visible,
 }
 /* Filled primary button: text, background, border, hover, active and disabled states; brand colours use Section A. EDIT HERE: #fff label contrast. */
 .btn-primary {
-  --bs-btn-color: (#790707);
+  --bs-btn-color: (#000000);
   --bs-btn-bg: var(--site-primary);
   --bs-btn-border-color: var(--site-primary);
-  --bs-btn-hover-color: #790707;
+  --bs-btn-hover-color: #000000;
   --bs-btn-hover-bg: var(--site-primary-hover);
   --bs-btn-hover-border-color: var(--site-primary-hover);
   --bs-btn-focus-shadow-rgb: var(--site-primary-rgb);
