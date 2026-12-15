@@ -17,13 +17,14 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
    Brand values live here; each variable explains which site elements it affects.
    RGB channels are comma-separated and must match the corresponding hex colour.
    ======================================================================== */
-:root{
+   :root{
   /* Brand palette */
-  --site-primary: #64c142; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
-  --site-primary-hover: #59359a; /* EDIT: primary hover colour; hovered buttons and links */
-  --site-primary-active: #4b2b83; /* EDIT: pressed/selected primary button colour */
+  --site-primary: rgba(165, 29, 8, 0.812); /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
+  --site-primary-hover: rgba(165, 29, 8, 0.812); /* EDIT: primary hover colour; hovered buttons and links */
+  --site-primary-active: rgba(165, 29, 8, 0.812); /* EDIT: pressed/selected primary button colour */
   --site-primary-rgb: 100, 193, 66; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
   --site-secondary: #64748b; /* EDIT: secondary brand colour; secondary buttons and utility classes */
+  --site-tertiary: #7c1414; /* EDIT: tertiary brand colour; tertiary buttons and utility classes */
   --site-secondary-hover: #475569; /* EDIT: hover state for secondary buttons and links */
   --site-secondary-active: #334155; /* EDIT: pressed/selected secondary buttons */
   --site-secondary-rgb: 100, 116, 139; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
@@ -39,15 +40,15 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
   --site-danger-rgb: 220, 53, 69; /* EDIT: RGB channels matching danger colour */
 
   /* Backgrounds and text */
-  --site-body-bg: #dbb6b6; /* EDIT: overall page background */
-  --site-surface: #ffffff; /* EDIT: cards, forms, modals and accordion backgrounds */
-  --site-surface-muted: #f8fafc; /* EDIT: shaded sections, card headers, dropdown hover and footer */
+  --site-body-bg: #0f0101; /* EDIT: overall page background */
+  --site-surface: #d2ddfe; /* EDIT: cards, forms, modals and accordion backgrounds */
+  --site-surface-muted: #000c17; /* EDIT: shaded sections, card headers, dropdown hover and footer */
   --site-text: #212529; /* EDIT: default paragraph/body and table text */
-  --site-text-muted: #64748b; /* EDIT: subdued labels, footer text and .text-muted */
-  --site-heading: #111827; /* EDIT: all heading text (h1â€“h6), navbar brand */
-  --site-border: #dee2e6; /* EDIT: cards, forms, tables and component borders */
-  --site-link: #e91c4c;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
-  --site-link-hover: #451ccc;; /* EDIT: hyperlinks on mouse hover */
+  --site-text-muted: #00275e; /* EDIT: subdued labels, footer text and .text-muted */
+  --site-heading: #7f0000; /* EDIT: all heading text (h1â€“h6), navbar brand */
+  --site-border: #000000; /* EDIT: cards, forms, tables and component borders */
+  --site-link: #000000;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
+  --site-link-hover: rgba(165, 29, 8, 0.812);; /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
   --site-font: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
@@ -112,6 +113,10 @@ body {
   line-height: var(--site-line-height);
   color: var(--site-text);
   background: var(--site-body-bg);
+  background-image: url('../../Assets/toile.webp');
+  box-shadow: inset 0 0 0 2000px rgba(242, 237, 240, 0.657);
+  background-size: cover;
+  background-position: center;  
 }
 /* Headings: typography and colour for HTML headings and Bootstrap .h1â€“.h6; edit Section A (line-height is 1.2 here). */
 h1, h2, h3, h4, h5, h6,
@@ -144,7 +149,8 @@ button:focus-visible,
 .text-primary-emphasis { color: var(--site-primary-hover) !important; }
 .bg-primary { background-color: rgba(var(--site-primary-rgb), var(--bs-bg-opacity, 1)) !important; }
 .bg-secondary { background-color: rgba(var(--site-secondary-rgb), var(--bs-bg-opacity, 1)) !important; }
-.bg-primary-subtle { background-color: rgba(var(--site-primary-rgb), 0.12) !important; }
+.bg-tertiary { background-color: black, var(--bs-bg-opacity, 1)) !important; }
+.bg-primary-subtle { background-color: rgb(90, 44, 44), 0.12) !important; }
 .bg-secondary-subtle { background-color: rgba(var(--site-secondary-rgb), 0.12) !important; }
 .border-primary { border-color: rgba(var(--site-primary-rgb), var(--bs-border-opacity, 1)) !important; }
 .border-secondary { border-color: rgba(var(--site-secondary-rgb), var(--bs-border-opacity, 1)) !important; }
@@ -158,14 +164,14 @@ button:focus-visible,
    ======================================================================== */
 /* All Bootstrap buttons: shape and padding use Section A; EDIT HERE: --bs-btn-font-weight controls label boldness. */
 .btn {
-  --bs-btn-border-radius: var(--site-radius);
-  --bs-btn-padding-y: var(--site-control-padding-y);
-  --bs-btn-padding-x: var(--site-control-padding-x);
+  --bs-btn-border-radius: var(100);
+  --bs-btn-padding-y: var(100);
+  --bs-btn-padding-x: var(100);
   --bs-btn-font-weight: 600;
 }
 /* Filled primary button: text, background, border, hover, active and disabled states; brand colours use Section A. EDIT HERE: #fff label contrast. */
 .btn-primary {
-  --bs-btn-color: #fff;
+  --bs-btn-color: #fdfcfc;
   --bs-btn-bg: var(--site-primary);
   --bs-btn-border-color: var(--site-primary);
   --bs-btn-hover-color: #fff;
@@ -257,20 +263,22 @@ button:focus-visible,
 /* ========================================================================
    F. NAVIGATION, NAVBARS, AND DROPDOWNS
    ======================================================================== */
-.navbar { --bs-navbar-brand-color: var(--site-heading); }
-.navbar-brand { font-weight: 700; }
+.navbar { 
+  --bs-navbar-brand-color: var(rgb(146, 52, 68)); 
+}
+.navbar-brand { font-weight: 800; }
 /* Light navbar links: normal, hover and active colours from Section A. */
 .navbar-light, .navbar[data-bs-theme="light"] {
-  --bs-navbar-color: var(--site-text);
+  --bs-navbar-color: var(rgb(0, 0, 255));
   --bs-navbar-hover-color: var(--site-primary);
   --bs-navbar-active-color: var(--site-primary);
 }
 .nav-link:hover, .nav-link:focus { color: var(--site-link-hover); }
-.nav-pills { --bs-nav-pills-border-radius: var(--site-radius); }
+.nav-pills { --bs-nav-pills-border-radius: var(rgb(149, 20, 166)); }
 /* Active pill navigation: primary background. */
 .nav-pills .nav-link.active,
-.nav-pills .show > .nav-link { background-color: var(--site-primary); }
-.nav-tabs .nav-link.active { color: var(--site-primary); }
+.nav-pills .show > .nav-link { background-color: var(rgb(91, 200, 120)); }
+.nav-tabs .nav-link.active { color: var(rgb(53, 153, 150)); }
 /* Dropdown menus: border, radius, hover background/text and selected item. EDIT HERE: #fff active item text contrast. */
 .dropdown-menu {
   --bs-dropdown-border-radius: var(--site-radius);
@@ -319,8 +327,8 @@ button:focus-visible,
    ======================================================================== */
 /* All Bootstrap tables: default text and grid border colours. */
 .table {
-  --bs-table-color: var(--site-text);
-  --bs-table-border-color: var(--site-border);
+  --bs-table-color: var(rgb(77, 77, 188));
+  --bs-table-border-color: var(rgb(102, 0, 255));
 }
 /* Primary-tinted tables: EDIT HERE (0.12â€“0.22): background, stripe, hover and active tint strengths. */
 .table-primary {
