@@ -3,14 +3,102 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
+    <title>Ameera's Wonderful Curriculum Vitae</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="./Bootstrap/boot.css">
   </head>
 
-  <body>
-    <h1>Flower</h1>
+<body>
+<div class="container-fluid">
+  <nav class="navbar sticky-top navbar-expand-lg bg-body-tertiary-subtle fw-bold" data-bs-theme="light">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="#Home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#Education">Education</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#Professional">Professional</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#Academic">Academic and Volunteer</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#Skills">Skills</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#Contact">Contact</a>
+        </li>
+      </ul>
+  </nav>
+</div>
+<div class="container-fluid">
+  <section id="Home">
+    <h3> Home </h3>
+      <p> Welcome, this is my wonderful curriculum vitae! </p>
+  </section>
+    <section id="Education">
+      <h3> Education </h3>
+        <h5>McGill University</h5>
+          <p> Master of Information Studies | 2025 – Present </p>
+            <h5>McGill University</h5>
+              <p> Bachelor of Arts and Science, Honours Psychology | 2020 – 2024 </p>
+  </section>
+    <section id="Professional">
+       <h3>Professional Experience</h3>
+         <h5>Dollard des Ormeaux Public Library</h5>
+            <p> Provided specific information and access 
+              to materials to users following a major flood
+              that restricted library access; assisted head
+              librarians with assessing missing materials 
+              and developing future projects </p>
+          <h5>Kirkland Public Library</h5>
+             <p>
+              Assisted patrons in accessing library services, arranged and organized documents according to the cataloguing system, and carried out minor repairs to damaged materials 
+             </p>
+            <h5>West Island Citizen Advocacy</h5>
+               <p>
+                  Provided practical support to isolated individuals in terms  of crisis intervention, documentation assistance and social support in collaboration with various local organizations
+                </p>
+            <h5>Cognition, Aging and Psychophysiology Lab</h5>
+                <p>Carried out in-depth research, produced a literature review,and completed data analysis for an original thesis under the supervision of Dr. Natalie A Phillips, lead researcher
+                </p>
+             <h5>Montreal Fluency Centre: Taylor Adolescent Program</h5>
+                <p> Evidence-based after-school tutoring program for students in grades 5-11 with learning and language difficulties, ADHD and/or on the autism spectrum
+                </p>
+   </section>
+     <section id="Skills">
+        <h3> Skills</h3>
+            <p> This is my body </p>    
+      </section>
+    <section id="Contact">
+    <h3> Contact</h3>
+      <div class="mx-left" style="width: 400px;">
+        <label for="exampleFormControlInput1" class="form-label">Email</label>
+        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+      </div>
+      <div class="mx-left" style="width: 400px;">
+        <label for="exampleFormControlInput1" class="form-label">Last Name</label>
+        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="Doe">
+      </div>  
+      <div class="mx-left" style="width: 400px;">
+        <label for="exampleFormControlInput1" class="form-label">First Name</label>
+        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="Jane">
+      </div>
+      <div class="mx-left" style="width: 400px;">
+        <label for="exampleFormControlTextarea1" class="form-label">Message</label>
+        <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+      </div>
+      <div class ="btn-group p-2">
+        <button type="button" class="btn btn-primary gap-9">Submit</button>
+      </div>       
+ </section>
+</div>   
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  
   </body>
+
+  
 </html>
