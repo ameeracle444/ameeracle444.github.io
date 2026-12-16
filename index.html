@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="Bootstrap/boot.css">
   </head>
 
+  <!-- ScrollSPY component which makes navigation bar tabs light up viewing the corresponding section -->
 <body data-bs-spy="scroll"
       data-bs-target="#navbarMain"
       data-bs-smooth-scroll="true"
@@ -17,6 +18,7 @@
     <h1 class="text-center">Ameera's Curriculum Vitae</h1>
 </div>
 </header>
+<!-- Navigation bar. Each Item is linked to a specific section. -->
 <nav id="navbarMain" class="navbar sticky-top navbar-expand-lg fw-bold">
   <div class="container-fluid">
     <ul class="nav nav-pills mx-auto flex-wrap justify-content-center">
@@ -41,15 +43,15 @@
       </ul>
 </div>
 </nav>
+<!-- Body section of the CV, containing key sections -->
 <div class="container-fluid">
-  <div class="row">
-    <div class="col-12">
 <section id="Home">
     <h2>Home</h2>
     <p>Welcome, this is my curriculum vitae!
       I am a Master of Information Studies student at McGill University. I am creating this document to share with you all my academic and professional experiences! I have a strong interest in research and special libraries,
       my goal is to eventually work in either a medical or law library, but recently have discovered that I absolutely love working with kids. I have very diverse, and unique experiences that have been incredibly rewarding,
       and I am so, so excited to share them with you!
+<!-- Button, clicking on it opens a new tab showing my CV in English and French  -->
        <p class="mt-3">
           <a href="Assets/KabirCV_AP_2026.pdf"
            target="_blank"
@@ -59,6 +61,7 @@
            Download PDF Version (French and English)!
            </a>
         </p>
+<!-- Continuation of main section -->
 </section>
     <section id="Education">
       <h2> Education </h2>
@@ -73,6 +76,7 @@
         What made me decide to pursue a career in library and information studies?
       </button>
     </h3>
+<!-- Accordion box which provides additonal information for my career path/choices -->
     <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
       <div class="accordion-body">I loved doing research and helping others find information. You'll see later on, that I even completed a thesis. 
         This was a pivotal moment in my academic journey, since it helped me understand that while, I found psychology incredibly fascinating, 
@@ -162,7 +166,8 @@
                 <li> Bangla: Basic proficiency </li>
               </ul>
     </p>
-      </section>
+    </section>
+<!-- Contact form so viewers can reach out to me with more questions, width takes into account mobile view -->
     <section id="Contact">
     <h2> Contact</h2>
     <div class =container-fluid>
@@ -189,7 +194,7 @@
       </div>       
  </section>
 </div>
-  </div>  
+</div>  
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
   
   </body>
